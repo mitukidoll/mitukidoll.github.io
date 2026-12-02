@@ -5588,5 +5588,111 @@
     "factions": [
       "ウルサス"
     ]
+  },
+    {
+    "id": 421,
+    "name": "ヴィイ",
+    "rarity": 6,
+    "race": "クランタ",
+    "country": "ウルサス",
+    "class": "術師",
+    "job": "秘術師",
+    "cost": 27,
+    "factions": [
+      "ウルサス"
+    ]
+  },
+    {
+    "id": 422,
+    "name": "クロージャ",
+    "rarity": 6,
+    "race": "サルカズ",
+    "country": "カズデル",
+    "class": "先鋒",
+    "job": "戦術家",
+    "cost": 15,
+    "factions": [
+      "ロドスアイランド"
+    ]
+  },
+    {
+    "id": 423,
+    "name": "ケルシー・エスペランタ",
+    "rarity": 6,
+    "race": "フェリーン",
+    "country": "ロドスアイランド",
+    "class": "医療",
+    "job": "空癒師",
+    "cost": 19,
+    "factions": [
+      "ロドスアイランド"
+    ]
+  },
+    {
+    "id": 424,
+    "name": "クラックボーン",
+    "rarity": 5,
+    "race": "ウルサス",
+    "country": "ウルサス",
+    "class": "重装",
+    "job": "本源衛士",
+    "cost": 19,
+    "factions": [
+      "ウルサス"
+    ]
+  },
+    {
+    "id": 425,
+    "name": "GALLUS²",
+    "rarity": 1,
+    "race": "",
+    "country": "別のニワトリ",
+    "class": "術師",
+    "job": "中堅術師",
+    "cost": 3,
+    "factions": [
+      "ロドスアイランド"
+    ]
+  },
+    {
+    "id": 426,
+    "name": "焔狐竜オーキッド",
+    "rarity": 6,
+    "race": "リーベリ",
+    "country": "クルビア",
+    "class": "狙撃",
+    "job": "精密射手",
+    "cost": 20,
+    "factions": [
+      "ロドスアイランド",
+      "行動予備隊A6"
+    ]
+  },
+    {
+    "id": 427,
+    "name": "ジンオウSカタパルト",
+    "rarity": 5,
+    "race": "クランタ",
+    "country": "カジミエーシュ",
+    "class": "前衛",
+    "job": "傭兵",
+    "cost": 10,
+    "factions": [
+      "ロドスアイランド",
+      "行動予備隊A6"
+    ]
+  },
+    {
+    "id": 428,
+    "name": "ロドス隠密隊",
+    "rarity": 1,
+    "race": "非公開",
+    "country": "不明",
+    "class": "先鋒",
+    "job": "戦術家",
+    "cost": 3,
+    "factions": [
+      "ロドスアイランド"
+    ]
   }
 ]
